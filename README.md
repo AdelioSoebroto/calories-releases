@@ -9,4 +9,4 @@ Open Terminal, paste this line and press Return:
 curl -fsSL https://github.com/AdelioSoebroto/calories-releases/releases/latest/download/install.sh | bash
 ```
 
-The app opens and walks you through setup. Updates appear inside the app (Calories ▸ Check for Updates…).
+The app opens and walks you through setup. After that it keeps itself up to date.
